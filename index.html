@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./style.css">
+  <title>Frontend Mentor | Age calculator app</title>
+</head>
+<body>
+  <main class="page-shell">
+    <section class="calculator-card">
+      <form class="age-form" novalidate>
+        <div class="date-grid">
+          <div class="field-group">
+            <label for="day">Day</label>
+            <input id="day" name="day" type="number" placeholder="DD" min="1" max="31" inputmode="numeric" />
+            <span id="day-error" class="error-message"></span>
+          </div>
+          <div class="field-group">
+            <label for="month">Month</label>
+            <input id="month" name="month" type="number" placeholder="MM" min="1" max="12" inputmode="numeric" />
+            <span id="month-error" class="error-message"></span>
+          </div>
+          <div class="field-group">
+            <label for="year">Year</label>
+            <input id="year" name="year" type="number" placeholder="YYYY" min="1" inputmode="numeric" />
+            <span id="year-error" class="error-message"></span>
+          </div>
+        </div>
+        <button type="submit" class="submit-button" aria-label="Calculate age">
+          <img src="./assets/images/icon-arrow.svg" alt="Submit" />
+        </button>
+      </form>
+      <section class="result-panel" aria-live="polite">
+        <div class="result-row">
+          <span class="value" id="years-result">--</span>
+          <span class="label">years</span>
+        </div>
+        <div class="result-row">
+          <span class="value" id="months-result">--</span>
+          <span class="label">months</span>
+        </div>
+        <div class="result-row">
+          <span class="value" id="days-result">--</span>
+          <span class="label">days</span>
+        </div>
+      </section>
+    </section>
+    <footer class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="#">AJshabill</a>.
+    </footer>
+  </main>
+  <script src="./script.js"></script>
+</body>
+</html>
